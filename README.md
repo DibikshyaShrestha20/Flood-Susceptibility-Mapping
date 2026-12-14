@@ -160,6 +160,6 @@ If you use this code or data, please cite:
 
 This project is released under the MIT License — see [LICENSE](LICENSE) for details.
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 Data provided by USGS, ESA Copernicus, CHIRPS, NASA SMAP, FAO/UNESCO, Esri, HydroSHEDS and the National Geoportal of Nepal.
